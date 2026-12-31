@@ -8,4 +8,4 @@ Thank you to everyone who built, tested, and maintained this mod.
 
 ## Upstream / Original Mod Attribution
 
-- cpw (Iron Chests)
+- [Iron Chests](https://github.com/cpw/ironchest) by cpw (GPL-3.0-only)

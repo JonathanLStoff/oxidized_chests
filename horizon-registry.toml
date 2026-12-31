@@ -7,7 +7,7 @@ Storage chests of seven tiers, from iron to obsidian, that open with a lid anima
 upgrade in place with matching upgrade items.
 
 ## Upstream License & Credits
-- Original mod: Iron Chests by cpw, based on an original idea by Lishid.
+- Original mod: [Iron Chests](https://github.com/cpw/ironchest) by cpw, based on an original idea by Lishid.
 - License: GNU General Public License, version 3. The full text is in `LICENSE.txt`.
 """
 authors = ["Jonathan Stoff (@JonathanLStoff)", "cpw (Iron Chests)", "Rekkit Contributors"]
