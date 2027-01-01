@@ -1,6 +1,6 @@
 id = "oxidized_chests"
 name = "Oxidized Chests"
-version = "0.1.1"
+version = "0.1.2"
 description = "Seven storage chests from iron to obsidian, with in-place upgrades that move their contents up a tier."
 authors = ["Jonathan Stoff (@JonathanLStoff)", "cpw (Iron Chests)", "Rekkit Contributors"]
 api = "0.2"
