@@ -1,6 +1,6 @@
 [package]
 name = "oxidized_chests"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 authors = ["Jonathan Stoff (@JonathanLStoff)", "cpw (Iron Chests)", "Rekkit Contributors"]
 description = "Oxidized Chests: seven storage chests from iron to obsidian with in-place upgrades."
