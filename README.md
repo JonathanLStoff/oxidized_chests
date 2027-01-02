@@ -9,10 +9,11 @@ upgrade in place with matching upgrade items.
 
 ## Screenshots
 
-![01_overview_front](screenshots/01_overview_front.png)
-![02_overview_back](screenshots/02_overview_back.png)
-![03_blocks_section_1](screenshots/03_blocks_section_1.png)
-![04_inventory_items_1](screenshots/04_inventory_items_1.png)
+![Storage room](screenshots/01_storage_room.jpg)
+![All chests](screenshots/02_all_chests.jpg)
+![Crystal chest](screenshots/03_crystal_chest.jpg)
+![Chest stack](screenshots/04_chest_stack.jpg)
+![Chest screen](screenshots/05_chest_screen.jpg)
 
 ## Installing
 
